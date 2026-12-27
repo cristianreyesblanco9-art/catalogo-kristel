@@ -1,0 +1,119 @@
+CATÁLOGO DIGITAL – KRISTHEL REBECA ACOSTA UREY
+================================
+
+CONTENIDO
+- index.html: catálogo premium + asesora interactiva + formulario de solicitud.
+- panel.html: panel privado de estadísticas agregadas.
+- assets/: fotos de experiencia y retrato suministrado para Kristhel.
+- functions/api/visita.js: registra visitas agregadas.
+- functions/api/wa.js: registra clics/solicitudes WhatsApp agregados.
+- functions/api/stats.js: API protegida del panel.
+
+FUNCIONES DEL ASESOR
+1. Tipo de servicio: internet, internet+TV, internet+móvil, full hogar.
+2. Personas y dispositivos conectados simultáneamente.
+3. Cantidad y tipo de televisores: analógico, pantalla plana, Smart TV, Android/Google TV.
+4. Cámaras: cantidad y resolución 720p, 1080p, 2K, 4K.
+5. Usos: navegación, streaming, teletrabajo, videojuegos, descargas.
+6. Compara recomendación, alternativa económica y mayor velocidad.
+7. Captura nombre, barrio, GPS, si ya tiene Tigo y prepara mensaje completo para Tigo o Claro.
+8. La cobertura queda pendiente para que Kristhel la verifique en el mapa.
+
+IMPORTANTE SOBRE PRECIOS
+Se conservaron los precios y nombres del ZIP recibido. Verifica vigencia, disponibilidad, condiciones y cobertura antes de compartir el catálogo con clientes. La estimación de Mbps es orientativa y no sustituye una validación técnica.
+
+PUBLICACIÓN EN CLOUDFLARE PAGES
+- Sube el contenido de esta carpeta a la raíz del repositorio GitHub (no subas el ZIP como un único archivo).
+- Build command: exit 0
+- Build output directory: .
+- Framework preset: None
+- Production branch: main
+
+BINDING PARA ESTADÍSTICAS
+En Cloudflare Pages > Settings > Functions > KV namespace bindings:
+- Variable name: STATS
+- KV namespace: crea uno llamado stats-catalogo
+
+CONTRASEÑA DEL PANEL
+En Cloudflare Pages > Settings > Variables and Secrets > Production:
+- Añade un secret llamado PANEL_PASSWORD con una contraseña privada elegida por ti.
+No se incluye una contraseña fija en el código.
+Panel: https://catalogo-kristhel.pages.dev/panel.html
+
+NOTAS
+- El navegador debe tener permiso de ubicación para compartir GPS. Si no, el cliente puede escribir su barrio y enviar la solicitud.
+- WhatsApp abre el mensaje redactado; el cliente confirma el envío dentro de WhatsApp.
+- La web no determina automáticamente la cobertura.
+- El panel almacena solo contadores agregados; no almacena nombre, teléfono ni coordenadas de prospectos.
+- El enlace de WhatsApp Tigo es +505 8257-8252 y Claro +505 8509-1639.
+
+
+ACTUALIZACIÓN DE ASESORÍA (23-12-2026)
+- El cuestionario recomienda por dispositivos: 1–5 (económico), 6–11 (200 Mbps), 12+ (300 Mbps), con ajuste por cámaras de alta demanda.
+- El cliente puede añadir ViX Premium a precio promocional de referencia C$110; HBO Max, Universal+ y Disney+ aparecen como opciones adicionales según el plan.
+- La promoción, disponibilidad, precios y compatibilidad de equipos deben confirmarse antes de contratar.
+- El botón de asesoría abre el cuestionario; se retiró el botón de WhatsApp directo del hero.
+- Para desplegar: mantener raíz del repositorio, framework None, build command vacío o exit 0, output directory .
+
+
+ACTUALIZACIÓN V4:
+- Fotografía del asesor centrada, sin franja negra, con fondo blanco y motivos Tigo.
+- Música de bienvenida a volumen moderado (22%). Los navegadores pueden bloquear la reproducción automática con sonido; se incluye un control visible para activarla.
+- La música se pausa al abrir el cuestionario y se intenta reanudar al cerrarlo.
+
+
+ACTUALIZACIÓN VISUAL Y AUDIO (v5)
+- Se sustituyó assets/kristhel-perfil.jpg por el nuevo retrato corporativo proporcionado por Cristian.
+- La fotografía conserva la proporción vertical y utiliza fondo blanco con logos Tigo, sin franjas negras.
+- La música intenta comenzar al cargar el catálogo y se pausa al iniciar el asesoramiento.
+- IMPORTANTE: Chrome, Safari y otros navegadores pueden bloquear el audio automático con sonido.
+  Si ocurre, el cliente verá el control «Escuchar música» y podrá iniciarla con un toque.
+  Ninguna página web puede obligar al navegador a reproducir sonido automáticamente.
+- Se reforzó la conservación de nombre, barrio y dirección al seleccionar Sí/No en la pregunta de Tigo.
+- Al seleccionar «Deportes y fútbol», ViX con promoción de referencia C$110 queda preseleccionado,
+  y puede cambiarse por canales incluidos, HBO Max, Universal+ o Disney+.
+
+
+VERSION 10 - PANEL ANALITICO
+- Incluye embudo de asesoría, selecciones de velocidad, clics WhatsApp y comparativo mensual.
+- Requiere variables Pages: PANEL_PASSWORD y binding KV namespace con nombre STATS.
+- Los eventos nuevos comienzan a recopilarse desde esta versión; los datos históricos no se pueden reconstruir.
+
+
+EDICION VISUAL FUTURISTA TIGO DEL PANEL V10
+- Panel privado rediseñado con fondo tecnológico azul, acentos luminosos y retrato del asesor.
+- Se conserva el seguimiento de estadísticas, embudo y comparativo mensual de la V10.
+\n\nVERSION 11 - CATALOGO FUTURISTA Y ACLARACION DE INTERNET INDIVIDUAL\n- Estilo visual futurista azul con acentos luminosos y microinteracciones.\n- En las promociones individuales de 100 Mbps C$625 y 200 Mbps C$810 se aclara expresamente que NO incluyen TV digital, canales básicos ni equipo IPTV Stick/USB Stick.\n- Se conserva la asesoría interactiva existente y el panel de analíticas V10.\n
+
+VERSION 12 - REDISENO FUTURISTA VISIBLE
+- Renovación visual marcada de portada, fondo, foto del asesor, promociones, tarjetas, botones y asesoría.
+- Se mantienen las aclaraciones explícitas: internet individual no incluye TV digital, canales básicos ni IPTV Stick/USB Stick.
+
+
+VERSION 13 - FONDO RED NEURONAL IA
+- Fondo tecnológico con conexiones, nodos luminosos y circuitos digitales en azul/cian.
+- Movimiento ambiental suave y respeto a la preferencia de movimiento reducido del dispositivo.
+- Conserva el aviso: internet individual no incluye TV digital, canales básicos ni IPTV Stick/USB Stick.
+
+
+VERSION 14 — SOLICITUDES INDIVIDUALES CON AUTORIZACIÓN
+- Se añadió una casilla obligatoria de autorización antes de enviar la solicitud comercial.
+- Al aceptar y enviar, el catálogo guarda en Cloudflare KV el nombre, barrio, dirección o ubicación compartida, servicio/canal, oferta y respuestas relevantes del cuestionario.
+- Se añadió la función functions/api/lead.js para guardar solicitudes autorizadas.
+- El panel privado consulta y muestra hasta las 200 solicitudes más recientes mediante la API protegida /api/stats.
+- Los registros se conservan hasta 365 días en KV.
+- Los visitantes que solo miran el catálogo siguen siendo anónimos; no se intenta identificarles.
+- Los datos de solicitudes son visibles únicamente desde el panel autenticado. El cliente debe marcar la autorización para que se guarden sus datos.
+REQUISITOS CLOUDFLARE
+- Mantener el binding KV existente: variable STATS, namespace stats-catalogo.
+- Mantener el secret PANEL_PASSWORD en Production.
+- Desplegar el contenido de este ZIP en la raíz del proyecto Pages (no subir el ZIP como un único archivo).
+- Los registros nuevos empiezan a guardarse después de publicar esta versión; los registros antiguos no se pueden reconstruir.
+
+
+PERSONALIZACIÓN KRISTHEL
+- Asesora: Kristhel Rebeca Acosta Urey.
+- WhatsApp TIGO: +505 8257-8252.
+- Contacto CLARO: +505 8509-1639.
+- Propuesta de nombre de proyecto Cloudflare Pages: catalogo-kristhel.
+- El dominio público y QR definitivo se deben generar después de publicar y verificar el sitio.
