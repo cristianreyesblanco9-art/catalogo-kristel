@@ -63,7 +63,7 @@ ACTUALIZACIÓN V4:
 
 
 ACTUALIZACIÓN VISUAL Y AUDIO (v5)
-- Se sustituyó assets/kristhel-perfil.jpg por el nuevo retrato corporativo proporcionado para esta edición.
+- Se sustituyó assets/kristhel-perfil.jpg por el nuevo retrato corporativo proporcionado por Cristian.
 - La fotografía conserva la proporción vertical y utiliza fondo blanco con logos Tigo, sin franjas negras.
 - La música intenta comenzar al cargar el catálogo y se pausa al iniciar el asesoramiento.
 - IMPORTANTE: Chrome, Safari y otros navegadores pueden bloquear el audio automático con sonido.
