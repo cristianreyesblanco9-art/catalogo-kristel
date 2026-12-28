@@ -1,10 +1,10 @@
-CATÁLOGO DIGITAL – KRISTHEL REBECA ACOSTA UREY
+CATÁLOGO DIGITAL – CRISTIAN REYES
 ================================
 
 CONTENIDO
-- index.html: catálogo premium + asesora interactiva + formulario de solicitud.
+- index.html: catálogo premium + asesor interactivo + formulario de solicitud.
 - panel.html: panel privado de estadísticas agregadas.
-- assets/: fotos de experiencia y retrato suministrado para Kristhel.
+- assets/: fotos de experiencia y retrato suministrado por Cristian.
 - functions/api/visita.js: registra visitas agregadas.
 - functions/api/wa.js: registra clics/solicitudes WhatsApp agregados.
 - functions/api/stats.js: API protegida del panel.
@@ -17,7 +17,7 @@ FUNCIONES DEL ASESOR
 5. Usos: navegación, streaming, teletrabajo, videojuegos, descargas.
 6. Compara recomendación, alternativa económica y mayor velocidad.
 7. Captura nombre, barrio, GPS, si ya tiene Tigo y prepara mensaje completo para Tigo o Claro.
-8. La cobertura queda pendiente para que Kristhel la verifique en el mapa.
+8. La cobertura queda pendiente para que Cristian la verifique en el mapa.
 
 IMPORTANTE SOBRE PRECIOS
 Se conservaron los precios y nombres del ZIP recibido. Verifica vigencia, disponibilidad, condiciones y cobertura antes de compartir el catálogo con clientes. La estimación de Mbps es orientativa y no sustituye una validación técnica.
@@ -38,14 +38,14 @@ CONTRASEÑA DEL PANEL
 En Cloudflare Pages > Settings > Variables and Secrets > Production:
 - Añade un secret llamado PANEL_PASSWORD con una contraseña privada elegida por ti.
 No se incluye una contraseña fija en el código.
-Panel: https://catalogo-kristhel.pages.dev/panel.html
+Panel: https://TU-PROYECTO.pages.dev/panel.html
 
 NOTAS
 - El navegador debe tener permiso de ubicación para compartir GPS. Si no, el cliente puede escribir su barrio y enviar la solicitud.
 - WhatsApp abre el mensaje redactado; el cliente confirma el envío dentro de WhatsApp.
 - La web no determina automáticamente la cobertura.
 - El panel almacena solo contadores agregados; no almacena nombre, teléfono ni coordenadas de prospectos.
-- El enlace de WhatsApp Tigo es +505 8257-8252 y Claro +505 8509-1639.
+- El enlace de WhatsApp Tigo es +505 8970-7360 y Claro +505 8403-2384.
 
 
 ACTUALIZACIÓN DE ASESORÍA (23-12-2026)
@@ -63,7 +63,7 @@ ACTUALIZACIÓN V4:
 
 
 ACTUALIZACIÓN VISUAL Y AUDIO (v5)
-- Se sustituyó assets/kristhel-perfil.jpg por el nuevo retrato corporativo proporcionado por Cristian.
+- Se sustituyó assets/cristian-perfil.jpg por el nuevo retrato corporativo proporcionado por Cristian.
 - La fotografía conserva la proporción vertical y utiliza fondo blanco con logos Tigo, sin franjas negras.
 - La música intenta comenzar al cargar el catálogo y se pausa al iniciar el asesoramiento.
 - IMPORTANTE: Chrome, Safari y otros navegadores pueden bloquear el audio automático con sonido.
@@ -109,11 +109,3 @@ REQUISITOS CLOUDFLARE
 - Mantener el secret PANEL_PASSWORD en Production.
 - Desplegar el contenido de este ZIP en la raíz del proyecto Pages (no subir el ZIP como un único archivo).
 - Los registros nuevos empiezan a guardarse después de publicar esta versión; los registros antiguos no se pueden reconstruir.
-
-
-PERSONALIZACIÓN KRISTHEL
-- Asesora: Kristhel Rebeca Acosta Urey.
-- WhatsApp TIGO: +505 8257-8252.
-- Contacto CLARO: +505 8509-1639.
-- Propuesta de nombre de proyecto Cloudflare Pages: catalogo-kristhel.
-- El dominio público y QR definitivo se deben generar después de publicar y verificar el sitio.

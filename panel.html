@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Analítica comercial | Kristhel Rebeca Acosta Urey</title>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Analítica comercial | Cristian Reyes</title>
 <style>
 :root{color-scheme:dark;--bg:#06112a;--panel:#0d2250;--panel2:#102b60;--line:#294477;--cyan:#35d5f4;--text:#f7faff;--muted:#b8c7e2;--green:#48d7a0;--gold:#ffd166}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 5% 20%,#0759a8 0,transparent 30%),radial-gradient(ellipse at 90% 0%,#123c83 0,transparent 35%),linear-gradient(135deg,#02091d,#061638 55%,#02091d);color:var(--text);font-family:Inter,system-ui,Arial,sans-serif}
@@ -15,14 +15,14 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;ba
 @media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}.three{grid-template-columns:1fr}}
 @media(max-width:520px){.wrap{width:calc(100% - 22px);margin:20px auto}.grid{grid-template-columns:1fr 1fr;gap:9px}.card{padding:14px}.metric{font-size:1.55rem}.rowline{grid-template-columns:85px 1fr 40px;font-size:.8rem}}
 </style></head><body><main class="wrap">
-<section id="login" class="card login"><div class="eyebrow">Kristhel Rebeca Acosta Urey · Catálogo digital</div><h1>Panel privado de actividad</h1><p class="muted">Acceso exclusivo del asesor.</p><label for="pw">Contraseña del panel</label><input id="pw" type="password" autocomplete="current-password" placeholder="Introduce tu contraseña"><button onclick="loadStats()">Entrar</button><p id="err" class="err"></p></section>
+<section id="login" class="card login"><div class="eyebrow">Cristian Reyes · Catálogo digital</div><h1>Panel privado de actividad</h1><p class="muted">Acceso exclusivo del asesor.</p><label for="pw">Contraseña del panel</label><input id="pw" type="password" autocomplete="current-password" placeholder="Introduce tu contraseña"><button onclick="loadStats()">Entrar</button><p id="err" class="err"></p></section>
 <div id="dashboard" hidden>
 <section class="brandhero">
-<div class="portraitbox"><img src="assets/kristhel-perfil.jpg" alt="Retrato del asesor Kristhel Rebeca Acosta Urey"></div>
+<div class="portraitbox"><img src="assets/cristian-perfil.jpg" alt="Retrato del asesor Cristian Reyes"></div>
 <div class="brandcopy">
 <div class="brandline"><div class="brand-eyebrow">Panel privado · Analítica comercial</div><div class="tigoword">ti<span>g</span>o</div></div>
 <h1>Rendimiento del catálogo digital</h1>
-<p class="sub">Servicios TIGO · Asesor: <b style="color:#ffe34d">Kristhel Rebeca Acosta Urey</b></p>
+<p class="sub">Servicios TIGO · Asesor: <b style="color:#ffe34d">Cristian Reyes</b></p>
 <div class="brandmeta"><div class="brandpill">◷ <b>Horario de Nicaragua</b></div><div class="brandpill">▦ <b>Comparativo mensual</b></div><div class="brandpill">◎ Datos agregados y privados</div></div>
 </div></section>
 <header class="top"><div><div class="eyebrow">Resumen de actividad</div><p class="sub">Estadísticas del catálogo. No se almacenan nombres, teléfonos ni ubicaciones de clientes.</p></div><div class="actions"><button class="secondary" onclick="loadStats(true)">↻ Actualizar datos</button><button class="secondary" onclick="logout()">Cerrar sesión</button></div></header>
@@ -73,10 +73,3 @@ function render(d){
 function logout(){sessionStorage.removeItem("panelpw");password="";location.reload();}
 window.addEventListener("load",()=>{const p=sessionStorage.getItem("panelpw");if(p){password=p;loadStats();}});
 </script></body></html>
-
-PERSONALIZACIÓN KRISTHEL
-- Asesora: Kristhel Rebeca Acosta Urey.
-- WhatsApp TIGO: +505 8257-8252.
-- Contacto CLARO: +505 8509-1639.
-- Propuesta de nombre de proyecto Cloudflare Pages: catalogo-kristhel.
-- El dominio público y QR definitivo se deben generar después de publicar y verificar el sitio.

@@ -28,7 +28,7 @@ const ADDONS=[
  {id:"universal",brand:"UNIVERSAL",name:"Universal+",price:220,desc:"Películas, series y canales Universal+."},
  {id:"disney",brand:"Disney+",name:"Disney+",price:460,desc:"Streaming; precio de referencia desde C$460, sujeto a plan y versión."}
 ];
-const WA={tigo:"50582578252",claro:"50585091639"};
+const WA={tigo:"50589707360",claro:"50584032384"};
 const state={step:0,form:{name:"",neighborhood:"",address:"",locationMode:""},answers:{service:"full",devices:"6–11",tvCount:"2",tvTypes:["Smart TV"],camera:"No",cameraCount:"1",resolution:"1080p",usage:["Streaming y redes sociales"],addon:"none",hasTigo:"No"},selected:null,location:null,recommendations:null};
 function money(n){return "C$"+Number(n).toLocaleString("en-US")}
 function renderCatalog(){
@@ -64,7 +64,7 @@ function renderStep(){
 </div>
 <div class="field"><label>¿Ya tienes servicio Tigo en casa?</label><div class="radio-row"><button type="button" class="pill ${a.hasTigo==='Sí'?'selected':''}" onclick="chooseHasTigo('Sí')">Sí</button><button type="button" class="pill ${a.hasTigo==='No'?'selected':''}" onclick="chooseHasTigo('No')">No</button></div></div>
 <div class="notice">La cobertura no se confirma automáticamente. Cristian revisará el punto o la dirección en Google Maps y te informará si hay disponibilidad.</div>
-<div class="field"><label>Elige el WhatsApp al que deseas enviar tu solicitud</label><div class="choices contact-choices"><button class="choice contact-tigo" onclick="sendLead('tigo')">WhatsApp Tigo<small>8257-8252 · Kristhel Rebeca Acosta Urey</small></button><button class="choice contact-claro" onclick="sendLead('claro')">WhatsApp Claro<small>8509-1639 · Kristhel Rebeca Acosta Urey</small></button></div></div>`;}
+<div class="field"><label>Elige el WhatsApp al que deseas enviar tu solicitud</label><div class="choices contact-choices"><button class="choice contact-tigo" onclick="sendLead('tigo')">WhatsApp Tigo<small>8970-7360 · Cristian Reyes</small></button><button class="choice contact-claro" onclick="sendLead('claro')">WhatsApp Claro<small>8403-2384 · Cristian Reyes</small></button></div></div>`;}
  c.innerHTML=html;
  const actions=document.getElementById("stepActions");actions.style.display=s<=4?"flex":"none";
  document.getElementById("backBtn").style.visibility=s===0?"hidden":"visible";
@@ -104,17 +104,9 @@ function sendLead(channel){
  if(mode==="gps"&&!loc){alert("Pulsa «Compartir ubicación de mi casa» y permite el acceso al GPS.");return}if(mode==="address"&&!address){alert("Escribe la dirección exacta del domicilio donde se instalará el servicio.");return}if(!mode){alert("Indica si estás en casa o fuera de casa para registrar correctamente la ubicación de instalación.");return}
  const p=state.selected,a=state.answers;const maps=mode==="gps"?`https://www.google.com/maps?q=${loc.lat},${loc.lon}`:googleAddressUrl(address);const waze=mode==="gps"?`https://waze.com/ul?ll=${loc.lat},${loc.lon}&navigate=yes`:"Abrir la dirección en Google Maps";
  const summary=`• Dispositivos simultáneos: ${a.devices}\n• Televisores: ${a.tvCount} (${(a.tvTypes||[]).join(", ")||"No especificado"})\n• Cámaras: ${a.camera}${a.camera==="Sí"?` · ${a.cameraCount} · ${a.resolution}`:""}\n• Uso del internet: ${(a.usage||[]).join(", ")}\n• Complemento: ${p.addon}${p.addonPrice?` (${money(p.addonPrice)} adicionales)`:""}`;
- const msg=`Hola Cristian, vi tu catálogo digital y deseo información para contratar.\n\nSOLICITUD DE PLAN\nOferta: ${p.name}\nCategoría: ${p.group}\nVelocidad: ${p.mbps} Mbps\nPrecio mensual total: ${money(p.total)}\nComplemento: ${p.addon}\n\nDATOS DEL CLIENTE\nNombre y apellido: ${name}\nBarrio/comunidad: ${neighborhood}\n¿Ya tiene servicio Tigo en casa?: ${a.hasTigo||"No indicado"}\n\nUBICACIÓN DE INSTALACIÓN\nGoogle Maps: ${maps}\nWaze: ${waze}\n\nRESPUESTAS DEL CUESTIONARIO\n${summary}\n\nCobertura: pendiente de verificación por Cristian.\nOrigen: Catálogo digital de Kristhel Rebeca Acosta Urey.`;
+ const msg=`Hola Cristian, vi tu catálogo digital y deseo información para contratar.\n\nSOLICITUD DE PLAN\nOferta: ${p.name}\nCategoría: ${p.group}\nVelocidad: ${p.mbps} Mbps\nPrecio mensual total: ${money(p.total)}\nComplemento: ${p.addon}\n\nDATOS DEL CLIENTE\nNombre y apellido: ${name}\nBarrio/comunidad: ${neighborhood}\n¿Ya tiene servicio Tigo en casa?: ${a.hasTigo||"No indicado"}\n\nUBICACIÓN DE INSTALACIÓN\nGoogle Maps: ${maps}\nWaze: ${waze}\n\nRESPUESTAS DEL CUESTIONARIO\n${summary}\n\nCobertura: pendiente de verificación por Cristian.\nOrigen: Catálogo digital de Cristian Reyes.`;
  trackWA("solicitud_"+channel);window.open("https://wa.me/"+WA[channel]+"?text="+encodeURIComponent(msg),"_blank","noopener");
 }
 function trackEvent(type){try{fetch("/api/visita",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({type,at:Date.now()})}).catch(()=>{})}catch(e){}}
 function trackWA(type){try{fetch("/api/wa",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({type,at:Date.now()})}).catch(()=>{})}catch(e){}}
 renderCatalog();trackEvent("page_view");document.getElementById("wizard").addEventListener("click",e=>{if(e.target.id==="wizard")closeWizard()});
-
-
-PERSONALIZACIÓN KRISTHEL
-- Asesora: Kristhel Rebeca Acosta Urey.
-- WhatsApp TIGO: +505 8257-8252.
-- Contacto CLARO: +505 8509-1639.
-- Propuesta de nombre de proyecto Cloudflare Pages: catalogo-kristhel.
-- El dominio público y QR definitivo se deben generar después de publicar y verificar el sitio.
